@@ -1,0 +1,17 @@
+body{margin:0}
+a{color:inherit}
+.btn:hover{opacity:.88}
+.step{transition:transform .2s}
+.step:hover{transform:translateY(-4px)}
+details{background:#fff;border-radius:20px;padding:20px 24px;margin:0 0 12px}
+details summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:26px;line-height:1;color:#A6555C}
+details[open] summary::after{content:"\2212"}
+details p{margin:12px 0 0}
+dialog{border:0;border-radius:28px;padding:0;max-width:440px;width:calc(100% - 32px);color:#2A2024;font-family:Inter,Helvetica,Arial,sans-serif;line-height:1.5}
+dialog::backdrop{background:rgba(42,32,36,.55)}
+.veld{display:block;margin:0 0 16px;font-weight:600;font-size:15px}
+.veld input{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:14px 16px;border:1.5px solid #E5C3BD;border-radius:14px;font:inherit;font-weight:400;font-size:16px;background:#FBEFEC}
+.veld input:focus{outline:2px solid #A6555C;outline-offset:1px;border-color:#A6555C}
+@media (max-width:600px){h1{font-size:40px!important}}
