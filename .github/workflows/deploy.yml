@@ -1,4 +1,6 @@
-# Zet de map public/ automatisch op je Hostnet-webhosting bij elke push naar main.
+# Livegang: zet de map public/ op je Hostnet-webhosting.
+# Start handmatig: Actions > Deploy naar Hostnet > Run workflow
+# (eerst testen op GitHub Pages, dan pas live zetten).
 # Nodig (GitHub > Settings > Secrets and variables > Actions):
 #   FTP_SERVER    bijv. ftp.jouwdomein.nl
 #   FTP_USERNAME  je FTP-gebruikersnaam uit het Hostnet-controlepaneel
@@ -6,8 +8,6 @@
 name: Deploy naar Hostnet
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:

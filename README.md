@@ -20,7 +20,14 @@ Open `public/index.html` in je browser.
 
 ## Publiceren
 
-Elke push naar de branch `main` zet `public/` via FTPS op de Hostnet-hosting.
+Twee stappen: eerst testen, dan live.
+
+1. **Testversie (GitHub Pages):** elke push naar `main` komt automatisch op
+   https://farahiffahtuarita-ctrl.github.io/nomi-website/
+   Eenmalig aanzetten: **Settings → Pages → Source: GitHub Actions**.
+2. **Live (Hostnet):** als de testversie goed is, ga je naar **Actions → Deploy naar Hostnet → Run workflow**.
+   Dit zet `public/` via FTPS op je Hostnet-hosting.
+
 Eenmalig instellen in GitHub → **Settings → Secrets and variables → Actions**:
 
 | Secret         | Waarde                                     |
@@ -30,4 +37,3 @@ Eenmalig instellen in GitHub → **Settings → Secrets and variables → Action
 | `FTP_PASSWORD` | FTP-wachtwoord                             |
 
 De doelmap staat in `deploy.yml` als `server-dir: /www/`; pas die aan als je webroot anders heet.
-Handmatig opnieuw publiceren kan via het tabblad **Actions → Deploy naar Hostnet → Run workflow**.
